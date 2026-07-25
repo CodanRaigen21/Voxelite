@@ -1,6 +1,7 @@
 const shelf = document.querySelector('[data-holds="shelf"]');
 
 [
+	{ "name": "10194 LEGO Creator Expert Emerald Night", "tag": "LEGO", "image": "10194.webp" },
 	{ "name": "10233 LEGO Creator Expert Horizon Express", "tag": "LEGO", "image": "10233.webp" },
 	{ "name": "3677 LEGO Red Cargo Train", "tag": "LEGO", "image": "3677.webp" },
 	{ "name": "60098 LEGO Heavy-Haul Train", "tag": "LEGO", "image": "60098.webp" },
@@ -436,6 +437,19 @@ const shelf = document.querySelector('[data-holds="shelf"]');
 	{ "name": "1978 Dodge Li'l Red Express Truck", "tag": "Hotwheels", "image": "hotwheels_000394.webp" },
 	{ "name": "1970 Dodge Hemi Challenger", "tag": "Hotwheels", "image": "hotwheels_000395.webp" },
 	{ "name": "Dodge Viper GTS-R", "tag": "Hotwheels", "image": "hotwheels_000396.webp" },
+	{ "name": "Cadillac Project GTP Hypercar", "tag": "Hotwheels", "image": "hotwheels_000397.webp" },
+	{ "name": "'87 Audi quattro", "tag": "Hotwheels", "image": "hotwheels_000398.webp" },
+	{ "name": "Maserati Shamal", "tag": "Hotwheels", "image": "hotwheels_000399.webp" },
+	{ "name": "Porsche 911 Carrera T", "tag": "Hotwheels", "image": "hotwheels_000400.webp" },
+	{ "name": "'16 Lamborghini Centenario Roadster", "tag": "Hotwheels", "image": "hotwheels_000401.webp" },
+	{ "name": "Bugatti Bolide", "tag": "Hotwheels", "image": "hotwheels_000402.webp" },
+	{ "name": "Ferrari SF90 Stradale", "tag": "Hotwheels", "image": "hotwheels_000403.webp" },
+	{ "name": "2023 Nissan Z", "tag": "Hotwheels", "image": "hotwheels_000404.webp" },
+	{ "name": "'70 Dodge Hemi Challenger", "tag": "Hotwheels", "image": "hotwheels_000405.webp" },
+	{ "name": "Gordon Murray Automotive T.50s", "tag": "Hotwheels", "image": "hotwheels_000406.webp" },
+	{ "name": "Gordon Murray Automotive T.33", "tag": "Hotwheels", "image": "hotwheels_000407.webp" },
+	{ "name": "Jaguar XJC V12 Coupe", "tag": "Hotwheels", "image": "hotwheels_000408.webp" },
+	{ "name": "Audi 90 quattro", "tag": "Hotwheels", "image": "hotwheels_000409.webp" },
 	{ "name": "Volvo EC220 Excavator", "tag": "Maisto", "image": "maisto_000001.webp" },
 	{ "name": "Maisto Mini Working Machines Bobcat T40.180SLP Telehandler w/Man Platform", "tag": "Maisto", "image": "maisto_000002.webp" },
 	{ "name": "Porsche 918 Spyder", "tag": "Matchbox", "image": "matchbox_094568.webp" },
